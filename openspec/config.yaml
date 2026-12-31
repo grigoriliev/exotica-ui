@@ -1,0 +1,92 @@
+schema: spec-driven
+
+# Shared by planning and implementation. Keep change-specific decisions in the change.
+context: |
+  ExoticaUI (exotica-ui) is an open-source, cross-platform library of specialized
+  GUI controls, instruments and displays. Use native platform APIs and rendering.
+  Generate dynamic geometry in code. SVG assets are optional. No embedded browsers.
+
+  Read PROJECT_PLAN.md for priorities, naming and architecture. Consult AGENTS.md,
+  ARCHITECTURE.md and relevant docs/adr/ records when present. Check the repository
+  before assuming a planned module, tool or feature exists.
+  openspec/specs/ defines current behavior. Propose changes through capability
+  deltas in openspec/changes/. Keep one contract per capability, with no parallel
+  component-local spec.yaml.
+
+  Start with Java 25, JavaFX, Maven Wrapper, JUnit, JPMS and GitHub Actions.
+  Phase 0 establishes the build, CI and documentation. Stop for review before
+  Phase 1. The first milestone covers RadialGauge, PressureGauge and a JavaFX
+  showcase. Defer Web (TypeScript/pnpm), Compose Multiplatform (Kotlin/Gradle),
+  the Maven BOM and optional bundles to their own later changes.
+
+  Group code, assets and tests by component. Publish one independently consumable
+  artifact per meaningful component per platform, initially versioned together.
+  Components may depend on shared foundations. Keep dependencies acyclic and
+  exclude unrelated controls, other GUI platforms and the showcase from libraries.
+  Extract shared modules only for demonstrated reuse. Avoid empty modules.
+  Use kebab-case for component IDs, directories and artifact IDs. The provisional
+  Maven group and Java namespace are dev.exoticaui. Use lowercase Java packages,
+  PascalCase classes, camelCase members and UPPER_SNAKE_CASE constants.
+
+  Keep the build working. Mark tasks complete only after verification. Report
+  commands, outcomes, skipped checks and remaining limitations.
+
+# Complement the spec-driven templates with project-specific review criteria.
+rules:
+  proposal:
+    - >-
+      Scope the change to one independently reviewable outcome. State goals, non-goals, affected
+      components and platforms, and any prerequisites.
+    - >-
+      Identify new modules, dependencies and impacts on public APIs, consumers and
+      compatibility.
+    - >-
+      Treat documented build and CI guarantees as contributor-facing behavior. Explain any
+      decision to skip specs for purely internal work.
+
+  specs:
+    - >-
+      Separate language-independent behavior (e.g. radial-gauge) from platform contracts (e.g.
+      radial-gauge-javafx). Reuse shared requirements across platforms.
+    - >-
+      Give each SHALL or MUST requirement concrete GIVEN/WHEN/THEN scenarios with observable
+      outcomes. Include defaults, constraints and failure cases where applicable.
+    - >-
+      For instruments, specify units, range boundaries, non-finite inputs, overflow and how raw,
+      displayed and accessible values relate. Use numeric examples suitable for shared test
+      vectors.
+    - >-
+      For platform APIs, cover relevant binding, lifecycle, styling, resizing, animation and
+      accessibility behavior.
+
+  design:
+    - >-
+      Show affected paths, module boundaries and dependency direction. Explain trade-offs and
+      flag lasting architectural decisions for docs/adr/.
+    - >-
+      For build changes, explain version choices and how to verify toolchain and dependency
+      compatibility locally and in CI.
+    - >-
+      For JavaFX libraries, explain JPMS exports and transitive dependencies. Address native
+      rendering, JavaFX Application Thread use and cleanup of listeners and animations where
+      relevant.
+    - >-
+      For shared assets, describe how each build packages and loads resources from the installed
+      artifact without relying on source-tree paths.
+
+  tasks:
+    - >-
+      Map affected scenarios to tests or explicit manual checks. Include relevant documentation
+      and runnable examples with the work they describe.
+    - >-
+      For Maven builds, run `./mvnw clean verify` from the root. For each affected module,
+      substitute its artifact ID in `./mvnw -pl :<artifactId> -am clean verify`. A parent-only
+      build verifies setup only.
+    - >-
+      For shared component behavior, add or update relevant JSON test vectors and run them on
+      affected implementations. Use JUnit for Java logic and toolkit integration tests for
+      JavaFX behavior.
+    - >-
+      For new libraries or changes to packaging or dependencies, check dependencies and resource
+      loading in an isolated consumer outside the checkout. Verify JPMS descriptors for Java
+      libraries.
