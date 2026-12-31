@@ -57,6 +57,14 @@ The [roadmap](PROJECT_PLAN.md#later-phases) also covers an analog VU meter,
 Web Components and Compose Multiplatform. Each platform will use native rendering
 and share behavioral specifications so that readings stay consistent.
 
+### Industrial pressure gauge preview
+
+<a href="components/pressure-gauge/README.md"><img src="components/pressure-gauge/assets/industrial/industrial-gauge.svg" width="240" alt="Industrial dial at 0 bar with a black enamel rim and ivory face"></a>
+
+The [pressure gauge artwork](components/pressure-gauge/README.md) is a standalone
+SVG. Explore the dial design and try different needle positions while the JavaFX
+control is still planned.
+
 ## Contributing
 
 Start with the [architecture](ARCHITECTURE.md), [project plan](PROJECT_PLAN.md) and the
@@ -76,8 +84,12 @@ describe the use case, affected platform and an example of the expected behavior
 For a gauge, a useful example gives the range, input reading and expected needle
 position. Keep proposals focused so contributors can review them before coding.
 
+For a new instrument or appearance, follow the
+[instrument documentation guide](docs/instrument-documentation.md).
 Coding agents should also read [AGENTS.md](AGENTS.md).
 
 ## License
 
 ExoticaUI is licensed under the [Apache License 2.0](LICENSE).
+See the [pressure gauge artwork credits](components/pressure-gauge/assets/ATTRIBUTION.md)
+for the source photograph and its CC BY 4.0 attribution.

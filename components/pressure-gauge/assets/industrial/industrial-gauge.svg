@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="name description">
+  <title id="name">Industrial pressure gauge</title>
+  <desc id="description">An upright dial marked from 0 to 10 bar in a black enamel case, with a counterweighted hand under glass.</desc>
+  <metadata>Adapted from https://commons.wikimedia.org/wiki/File:1990s_WIKA_analog_pressure_gauge_0_to_600_bar_Alexander_Wiegand_Germany.jpg by R. Henrik Nilsson, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . Redrawn in SVG, recentered and straightened. Replaced the scales and removed branding and certification marks.</metadata>
+  <defs>
+    <linearGradient id="ivory" x2=".28" y2="1">
+      <stop stop-color="#d5dacb"/><stop offset=".34" stop-color="#e1e4da"/>
+      <stop offset=".69" stop-color="#e5e8df"/><stop offset="1" stop-color="#d4d8cd"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" x2="1" y1=".9" y2=".2">
+      <stop stop-color="#110f0d"/><stop offset=".28" stop-color="#0c0d0e"/>
+      <stop offset=".65" stop-color="#151717"/><stop offset="1" stop-color="#24231e"/>
+    </linearGradient>
+    <linearGradient id="lip" x1="0" x2="1" y1=".26" y2=".54">
+      <stop stop-color="#171a1c"/><stop offset=".48" stop-color="#131511"/>
+      <stop offset="1" stop-color="#444642"/>
+    </linearGradient>
+    <radialGradient id="shine">
+      <stop stop-color="white"/><stop offset=".3" stop-color="#f8efdd" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#c1cfff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="screw" cx=".1" cy=".35" r=".89">
+      <stop stop-color="white"/><stop offset=".15" stop-color="#fff"/><stop offset=".38" stop-color="#989686"/>
+      <stop offset=".64" stop-color="#474236"/><stop offset="1" stop-color="#746e5f"/>
+    </radialGradient>
+    <g id="bolt">
+      <circle r="21.5" cy="1" fill="#6a675c"/>
+      <circle r="20" fill="url(#screw)" stroke="#d1c9b0" stroke-width="1.3"/>
+      <path d="M-1 -19V19" stroke="#cbc4aa" stroke-width="4"/>
+      <path d="M1 -18.5V18.5" stroke="#514832" stroke-width="2.5"/>
+      <ellipse cx="-11" cy="3" rx="9" ry="3" fill="url(#shine)"/>
+    </g>
+    <linearGradient id="pointerFinish" x2="1" y2=".08">
+      <stop stop-color="#48403c"/><stop offset=".48" stop-color="#292423"/><stop offset="1" stop-color="#372f2e"/>
+    </linearGradient>
+    <radialGradient id="hubFinish">
+      <stop stop-color="#423d38"/><stop offset=".6" stop-color="#33312d"/>
+      <stop offset=".72" stop-color="#4a4741"/><stop offset=".81" stop-color="#2a2723"/><stop offset="1" stop-color="#191916"/>
+    </radialGradient>
+    <radialGradient id="sky">
+      <stop stop-color="#667faa" stop-opacity=".42"/><stop offset=".65" stop-color="#476590" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#253b5b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haze"><stop stop-color="#f8f5e1" stop-opacity=".36"/><stop offset="1" stop-color="#f7fcfb" stop-opacity="0"/></radialGradient>
+    <linearGradient id="rimLight" x2="0" y2="1">
+      <stop stop-color="#ddd" stop-opacity="0"/><stop offset=".08" stop-color="#c1b09e" stop-opacity=".05"/>
+      <stop offset=".22" stop-color="#f9f2f0" stop-opacity=".93"/><stop offset=".32" stop-color="#b9bbc1" stop-opacity=".11"/>
+      <stop offset=".4" stop-color="#dfe7ed" stop-opacity=".27"/><stop offset=".54" stop-color="#fff" stop-opacity=".96"/>
+      <stop offset=".60" stop-color="#e0e0e1" stop-opacity=".57"/><stop offset=".74" stop-color="#ddd" stop-opacity=".03"/>
+      <stop offset=".9" stop-color="#aaa" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftLight" x2="0" y2="1">
+      <stop stop-color="#e9f1ff" stop-opacity="0"/><stop offset=".24" stop-color="#ffe4dc" stop-opacity=".26"/>
+      <stop offset=".36" stop-color="white"/><stop offset=".42" stop-color="#fff" stop-opacity=".81"/>
+      <stop offset=".51" stop-color="#f6e1d4" stop-opacity=".07"/><stop offset=".74" stop-color="#f5eee1" stop-opacity=".09"/>
+      <stop offset=".795" stop-color="#fff" stop-opacity=".77"/><stop offset=".88" stop-color="#ddd" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="edge">
+      <stop offset=".76" stop-color="#6b705f" stop-opacity="0"/>
+      <stop offset=".94" stop-color="#505440" stop-opacity=".05"/>
+      <stop offset=".987" stop-color="#383933" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#151717" stop-opacity=".51"/>
+    </radialGradient>
+    <linearGradient id="hood" gradientUnits="userSpaceOnUse" x1="108" x2="312" y1="490" y2="367">
+      <stop stop-color="#282c2d"/><stop offset=".41" stop-color="#646b6e"/>
+      <stop offset=".87" stop-color="#878c8a"/><stop offset="1" stop-color="#a1a696"/>
+    </linearGradient>
+    <linearGradient id="shade" gradientUnits="userSpaceOnUse" x1="332" x2="400" y1="101" y2="173">
+      <stop stop-color="#101211" stop-opacity=".92"/><stop offset="1" stop-color="#363730" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glassLight" x2="1" y2=".08">
+      <stop stop-color="#f8fbff" stop-opacity="0"/>
+      <stop offset=".31" stop-color="#fffcf2" stop-opacity=".14"/>
+      <stop offset=".69" stop-color="#fff" stop-opacity=".035"/>
+      <stop offset="1" stop-color="#f3fbff" stop-opacity="0"/>
+    </linearGradient>
+    <path id="rightArc" d="M500 38A462 462 0 0 1 500 962"/>
+    <path id="leftArc" d="M500 20A480 480 0 0 0 500 980"/>
+    <clipPath id="caseClip"><circle cx="500" cy="500" r="488"/></clipPath>
+    <clipPath id="window"><circle cx="500" cy="500" r="411"/></clipPath>
+    <clipPath id="dialClip"><circle cx="500" cy="500" r="394"/></clipPath>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="glow" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+
+    <!-- The zero-degree silhouette points up. Both instances share this rotation. -->
+    <path id="needle" transform="rotate(-135)" d="M0 -283 Q4 -281 5 -260 L13 -38 C13 -26 36 -29 36 0 Q36 20 15 34 C21 69 33 104 46 132 Q52 146 35 149 Q-7 154 -39 143 Q-51 139 -42 122 Q-24 77 -18 35 Q-58 -4 -12 -32 L-4 -264 Q-3 -281 0 -283Z"/>
+
+    <!-- One bar spans ten divisions. The red and black strokes share a centerline. -->
+    <g id="major">
+      <path d="M0 -265V-289" stroke="#3b3934" stroke-width="3.5"/>
+      <path d="M0 -282V-298" stroke="#383732" stroke-width="9.5"/>
+      <path d="M0 -258V-238" stroke="#ce4846" stroke-width="3"/>
+      <path d="M0 -245V-230" stroke="#d84e4b" stroke-width="8"/>
+    </g>
+    <g id="half">
+      <path d="M0 -265V-289" stroke="#413f3b" stroke-width="3.8"/>
+      <path d="M0 -258V-242" stroke="#d95650" stroke-width="3.3"/>
+    </g>
+    <g id="minor">
+      <path d="M0 -265V-280" stroke="#44433d" stroke-width="3.3"/>
+      <path d="M0 -258V-248" stroke="#d96157" stroke-width="3"/>
+    </g>
+    <g id="interval">
+      <use xlink:href="#major"/>
+      <use xlink:href="#minor" transform="rotate(2.7)"/>
+      <use xlink:href="#minor" transform="rotate(5.4)"/>
+      <use xlink:href="#minor" transform="rotate(8.1)"/>
+      <use xlink:href="#minor" transform="rotate(10.8)"/>
+      <use xlink:href="#half" transform="rotate(13.5)"/>
+      <use xlink:href="#minor" transform="rotate(16.2)"/>
+      <use xlink:href="#minor" transform="rotate(18.9)"/>
+      <use xlink:href="#minor" transform="rotate(21.6)"/>
+      <use xlink:href="#minor" transform="rotate(24.3)"/>
+    </g>
+
+    <path id="digit0" d="M-6 -10a6 6 0 0 1 12 0V10a6 6 0 0 1 -12 0Z"/>
+    <path id="digit1" d="M-4 -11L2 -16V16"/>
+    <path id="digit2" d="M-6 -11Q-6 -16 0 -16Q6 -16 6 -10Q6 -6 3 -2L-6 12V16H6"/>
+    <path id="digit3" d="M-6 -12Q-5 -16 0 -16Q6 -16 6 -10V-6Q6 -1 0 -1Q6 -1 6 5V10Q6 16 0 16Q-6 16 -6 11"/>
+    <path id="digit4" d="M2 -16L-7 7H7M3 0V16"/>
+    <path id="digit5" d="M6 -16H-5V-2Q6 -6 6 3V10Q6 16 0 16Q-6 16 -6 11"/>
+    <path id="digit6" d="M6 -11Q6 -16 0 -16Q-6 -16 -6 -10V10a6 6 0 0 0 12 0V5a6 6 0 0 0 -12 0"/>
+    <path id="digit7" d="M-6 -16H6L-3 16"/>
+    <path id="digit8" d="M0 -1Q-5.5 -1 -5.5 -7V-10.5a5.5 5.5 0 0 1 11 0V-7Q5.5 -1 0 -1Q6 -1 6 5V10a6 6 0 0 1 -12 0V5Q-6 -1 0 -1Z"/>
+    <use id="digit9" xlink:href="#digit6" transform="rotate(180)"/>
+  </defs>
+
+  <g id="housing">
+    <circle cx="500" cy="500" r="490" fill="url(#case)"/>
+    <circle cx="500" cy="500" r="448" fill="#0c0d0d" stroke="#292a26" stroke-width="4"/>
+    <circle cx="500" cy="500" r="436" fill="url(#lip)"/>
+    <circle cx="500" cy="500" r="411" fill="#171817" stroke="#464843" stroke-width="3"/>
+    <g fill="none" clip-path="url(#caseClip)">
+      <g stroke="url(#rimLight)">
+        <use xlink:href="#rightArc" stroke-width="29" opacity=".58" filter="url(#glow)"/>
+        <use xlink:href="#rightArc" stroke-width="12" opacity=".67" filter="url(#soft)"/>
+        <use xlink:href="#rightArc" stroke-width="3.5"/>
+      </g>
+      <g stroke="url(#leftLight)">
+        <use xlink:href="#leftArc" stroke-width="14" opacity=".43" filter="url(#soft)"/>
+        <use xlink:href="#leftArc" stroke-width="3"/>
+      </g>
+      <circle cx="500" cy="500" r="409" stroke="#828578" stroke-width="2" opacity=".58"/>
+      <circle cx="500" cy="500" r="436" stroke="#737972" stroke-width="3" opacity=".38"/>
+    </g>
+  </g>
+  <g id="face" clip-path="url(#dialClip)">
+    <circle cx="500" cy="500" r="394" fill="url(#ivory)"/>
+    <path d="M65 66H895V260C674 48 383 44 210 267C150 345 128 445 134 536C145 694 231 827 398 911L82 914Z" fill="url(#hood)"/>
+    <path d="M83 446Q114 433 144 439Q156 265 335 128L51 105Z" fill="#141619" opacity=".34" filter="url(#soft)"/>
+    <path d="M88 86H554L392 182L124 362Z" fill="url(#shade)" filter="url(#glow)"/>
+    <circle cx="500" cy="500" r="394" fill="url(#edge)"/>
+  </g>
+
+  <g id="graduations" transform="translate(500 500)" fill="none">
+    <path d="M-187.383 187.383A265 265 0 1 1 187.383 187.383" stroke="#3c3a34" stroke-width="3.5"/>
+    <path d="M-182.434 182.434A258 258 0 1 1 182.434 182.434" stroke="#d9514b" stroke-width="3"/>
+    <use xlink:href="#interval" transform="rotate(-135)"/>
+    <use xlink:href="#interval" transform="rotate(-108)"/>
+    <use xlink:href="#interval" transform="rotate(-81)"/>
+    <use xlink:href="#interval" transform="rotate(-54)"/>
+    <use xlink:href="#interval" transform="rotate(-27)"/>
+    <use xlink:href="#interval" transform="rotate(0)"/>
+    <use xlink:href="#interval" transform="rotate(27)"/>
+    <use xlink:href="#interval" transform="rotate(54)"/>
+    <use xlink:href="#interval" transform="rotate(81)"/>
+    <use xlink:href="#interval" transform="rotate(108)"/>
+    <use xlink:href="#major" transform="rotate(135)"/>
+  </g>
+  <g id="labels" fill="none" stroke="#3b3934" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(256.755 743.245) scale(1.4)"><title>0</title><use xlink:href="#digit0"/></g>
+    <g transform="translate(182.347 603.212) scale(1.4)"><title>1</title><use xlink:href="#digit1"/></g>
+    <g transform="translate(170.112 447.751) scale(1.4)"><title>2</title><use xlink:href="#digit2"/></g>
+    <g transform="translate(229.788 303.68) scale(1.4)"><title>3</title><use xlink:href="#digit3"/></g>
+    <g transform="translate(348.367 202.404) scale(1.4)"><title>4</title><use xlink:href="#digit4"/></g>
+    <g transform="translate(500 166) scale(1.4)"><title>5</title><use xlink:href="#digit5"/></g>
+    <g transform="translate(651.633 202.404) scale(1.4)"><title>6</title><use xlink:href="#digit6"/></g>
+    <g transform="translate(770.212 303.68) scale(1.4)"><title>7</title><use xlink:href="#digit7"/></g>
+    <g transform="translate(829.888 447.751) scale(1.4)"><title>8</title><use xlink:href="#digit8"/></g>
+    <g transform="translate(817.653 603.212) scale(1.4)"><title>9</title><use xlink:href="#digit9"/></g>
+    <g transform="translate(743.245 743.245) scale(1.4)"><title>10</title><use xlink:href="#digit1" x="-10"/><use xlink:href="#digit0" x="10"/></g>
+  </g>
+  <g id="units" transform="translate(500 751)" fill="none" stroke="#d44d47" stroke-width="5.6" stroke-linejoin="round">
+    <title>bar</title>
+    <path transform="scale(1.32) translate(-6.5 -106)" d="M-17 86V124H-9Q-6 124 -6 120V103Q-6 99 -10 99H-17 M2 105Q2 98 7 98Q13 98 13 103V124H5Q2 124 2 120V115Q2 111 7 111H13 M21 96V126M21 104Q24 98 30 98"/>
+  </g>
+  <g id="fasteners">
+    <use xlink:href="#bolt" transform="translate(446 676) rotate(-5)"/>
+    <use xlink:href="#bolt" transform="translate(554 676) rotate(12)"/>
+  </g>
+  <g id="movement" transform="translate(500 500)">
+    <use id="needle-shadow" xlink:href="#needle" transform="translate(17 10)" fill="#121514" opacity=".38" filter="url(#soft)"/>
+    <use id="hand" xlink:href="#needle" fill="url(#pointerFinish)" stroke="#211f1d" stroke-width=".8"/>
+    <g id="hub">
+      <circle r="31" fill="url(#hubFinish)"/>
+      <path d="M-25 -5A25 25 0 0 1 11 -23" fill="none" stroke="#dedad0" opacity=".17" stroke-width="1.5"/>
+      <circle r="6.8" fill="url(#screw)"/>
+    </g>
+  </g>
+  <g id="reflections" clip-path="url(#window)">
+    <ellipse cx="128" cy="323" rx="100" ry="234" fill="url(#sky)" transform="rotate(32 147 287)"/>
+    <path d="M59 455Q124 198 247 194Q146 301 141 435Z" fill="#35516a" opacity=".28" filter="url(#soft)"/>
+    <path d="M132 537Q181 743 365 889Q177 820 117 709Z" fill="#637999" opacity=".16"/>
+    <path d="M243 226Q492 286 749 200L771 236Q532 345 266 285ZM222 625L822 346L842 375L257 658Z" fill="#fffdf3" opacity=".026" filter="url(#glow)"/>
+    <ellipse cx="265" cy="445" rx="128" ry="156" fill="url(#haze)"/>
+    <path d="M151 492Q368 539 529 429L678 390Q510 495 450 503C348 539 258 553 155 528Z" fill="url(#glassLight)" filter="url(#soft)"/>
+  </g>
+</svg>
