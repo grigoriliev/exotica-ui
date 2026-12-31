@@ -33,7 +33,7 @@ mvnw.cmd clean verify
 
 Check that the version output shows Java 25 and Maven 3.9.16. The compiler
 release setting alone cannot detect an older JDK when there are no sources.
-The [parent POM](pom.xml) manages JavaFX Controls 25.0.5.1 and JUnit Jupiter
+The [parent POM](pom.xml) manages JavaFX Controls 27.0.1.1 and JUnit Jupiter
 6.1.3 for future modules. A successful build verifies the wrapper and parent
 setup only. Compilation, toolkit tests and resource packaging need real modules.
 

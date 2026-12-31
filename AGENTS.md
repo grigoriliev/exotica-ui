@@ -43,7 +43,7 @@ modules out of bootstrap. Stop after Phase 0 for review before starting Phase 1.
   and commands available in the checkout.
 - Follow the [checkout instructions](README.md#verify-a-checkout). Set `JAVA_HOME`
   to JDK 25 and allow Maven Central downloads on cache misses. The parent manages
-  JavaFX Controls 25.0.5.1. Check for Java 25 and Maven 3.9.16 with `./mvnw --version`
+  JavaFX Controls 27.0.1.1. Check for Java 25 and Maven 3.9.16 with `./mvnw --version`
   and run `./mvnw clean verify` from the root. In Windows Command Prompt use
   `mvnw.cmd --version` and `mvnw.cmd clean verify`.
 - A parent-only build verifies setup only. Compilation, toolkit tests and resource
