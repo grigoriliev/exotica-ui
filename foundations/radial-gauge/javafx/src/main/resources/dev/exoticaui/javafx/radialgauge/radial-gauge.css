@@ -1,0 +1,31 @@
+.radial-gauge {
+    -exotica-face: #f5f8fa;
+    -exotica-ink: #193449;
+    -exotica-needle: #008477;
+    -exotica-warning: #d54b27;
+}
+.radial-gauge.dark {
+    -exotica-face: #112435;
+    -exotica-ink: #def0fa;
+    -exotica-needle: #52e4c4;
+    -exotica-warning: #ff805c;
+}
+.radial-gauge .gauge-face {
+    -fx-fill: -exotica-face;
+    -fx-stroke: -exotica-ink;
+    -fx-stroke-width: 6;
+}
+.radial-gauge .gauge-warning {
+    -fx-stroke: -exotica-warning;
+    -fx-stroke-width: 19;
+}
+.radial-gauge .gauge-tick { -fx-stroke: -exotica-ink; }
+.radial-gauge .gauge-number, .radial-gauge .gauge-unit, .radial-gauge .gauge-hub {
+    -fx-fill: -exotica-ink;
+    -fx-font-size: 58px;
+}
+.radial-gauge .gauge-hand, .radial-gauge .gauge-pin, .radial-gauge .gauge-readout {
+    -fx-fill: -exotica-needle;
+    -fx-font-size: 84px;
+    -fx-font-weight: bold;
+}

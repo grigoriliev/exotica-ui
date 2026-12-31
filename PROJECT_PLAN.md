@@ -13,6 +13,7 @@ copying code or pulling in unrelated controls.
 
 **Phase 0 reviewed.** The [review record](openspec/changes/archive/2026-12-31-bootstrap-javafx-build/tasks.md#phase-0-review-results)
 covers the successful Linux and Windows builds and the remaining Windows environment check.
+The [JavaFX radial gauge](foundations/radial-gauge/README.md) is the first [Phase 1](#phase-1-radial-gauge) control.
 
 - [Roadmap](#roadmap)
 - [Working with OpenSpec](#working-with-openspec)

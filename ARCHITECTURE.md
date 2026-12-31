@@ -2,16 +2,17 @@
 
 ## What exists today
 
-The [root POM](pom.xml) is the Java parent and aggregation point. It has no
-child modules. It sets release 25, UTF-8, lifecycle plugin versions and
+The [root POM](pom.xml) is the Java parent and aggregation point. It builds the
+[radial gauge](foundations/radial-gauge/javafx/pom.xml). It sets release 25, UTF-8, lifecycle plugin versions and
 Surefire module-path defaults. Dependency management supplies JavaFX Controls
 and JUnit versions when a child declares those dependencies.
 
 The [wrapper configuration](.mvn/wrapper/maven-wrapper.properties) pins Maven
 and its checksum for both launchers. The [CI workflow](.github/workflows/java-build.yml)
-runs the same parent build as the [local checkout instructions](README.md#verify-a-checkout).
-A green build establishes that setup works. There is no library to compile,
-package or consume yet.
+runs the root build from the [checkout instructions](README.md#verify-a-checkout).
+The Linux job uses GTK and Xvfb and Windows uses the hosted desktop.
+Both check for executed logic and toolkit suites. Independent consumer checks
+use the installed modular JAR and its stylesheet outside the source tree.
 
 See [AGENTS.md](AGENTS.md) for repository checks and the
 [OpenSpec workflow](PROJECT_PLAN.md#working-with-openspec) for the path from
@@ -28,16 +29,15 @@ showcase/javafx/  →  components/pressure-gauge/javafx/
        └──────────→  foundations/radial-gauge/javafx/
 ```
 
-The radial gauge will be usable directly. It owns the reusable scale and
+The radial gauge is usable directly. It owns the reusable scale and
 rendering behavior. The pressure gauge will specialize it. Neither library
 depends on the showcase. Keep dependencies acyclic and introduce shared
 core modules only when multiple consumers need them.
 
-JavaFX libraries will use JPMS, export only public packages and avoid split
+JavaFX libraries use JPMS, export only public packages and avoid split
 packages. Use `requires transitive` when a dependency's types appear in the
 public API and consumers need readability. Keep skin internals private.
-Run toolkit work on the JavaFX Application Thread and add a display or
-supported headless setup to CI with the first toolkit tests.
+Run toolkit work on the JavaFX Application Thread.
 
 Store assets and shared test vectors beside the instrument's platform
 directories. Package assets into each artifact and check resource loading
@@ -51,3 +51,4 @@ on every platform.
 3. [Distribute components independently](docs/adr/0003-component-distribution.md)
 4. [Render through native platform APIs](docs/adr/0004-native-rendering.md)
 5. [Keep behavior contracts language independent](docs/adr/0005-shared-contracts.md)
+6. [Extend the radial control through JavaFX skins](docs/adr/0006-radial-skins.md)
