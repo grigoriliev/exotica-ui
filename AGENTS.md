@@ -7,7 +7,7 @@ These instructions apply throughout the repository.
 - Check `git status --short` and inspect the relevant files. Preserve unrelated work.
 - Read [PROJECT_PLAN.md](PROJECT_PLAN.md) for priorities and
   [openspec/config.yaml](openspec/config.yaml) for project and artifact conventions.
-  Consult `ARCHITECTURE.md` and relevant records in `docs/adr/` when available.
+  Consult [ARCHITECTURE.md](ARCHITECTURE.md) and the linked decision records.
 - Treat the roadmap as planned work. Check the checkout before assuming a module,
   command or API exists. Keep [README.md](README.md) accurate about what works today.
 - For documentation edits that leave behavior unchanged, update the relevant
@@ -41,9 +41,15 @@ modules out of bootstrap. Stop after Phase 0 for review before starting Phase 1.
   Libraries must remain usable without the showcase or unrelated controls.
 - For documentation, check local links, examples and consistency with the files
   and commands available in the checkout.
-- Once the wrapper exists, run `./mvnw clean verify` for Maven changes. For an
-  affected module, also run `./mvnw -pl :<artifactId> -am clean verify` with its
-  actual artifact ID. A parent-only build verifies the build setup only.
+- Follow the [checkout instructions](README.md#verify-a-checkout). Set `JAVA_HOME`
+  to JDK 25 and allow Maven Central downloads on cache misses. The parent manages
+  JavaFX Controls 25.0.5.1. Check for Java 25 and Maven 3.9.16 with `./mvnw --version`
+  and run `./mvnw clean verify` from the root. In Windows Command Prompt use
+  `mvnw.cmd --version` and `mvnw.cmd clean verify`.
+- A parent-only build verifies setup only. Compilation, toolkit tests and resource
+  packaging need real modules. Once present, also run
+  `./mvnw -pl :<artifactId> -am clean verify` for each affected module with its
+  actual artifact ID.
 - Match changed scenarios to tests or explicit manual checks. Use JUnit for
   logic and the JavaFX Application Thread for toolkit operations. Check packaging
   changes with an isolated consumer outside the checkout.

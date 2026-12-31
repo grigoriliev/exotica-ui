@@ -11,9 +11,8 @@ platform's own APIs. The same input should produce the same reading on every sup
 scale and rendering model. The second proves that a specialized instrument can reuse it without
 copying code or pulling in unrelated controls.
 
-**Next step** — Propose [Phase 0](#phase-0-bootstrap) as `bootstrap-javafx-build`. OpenSpec is
-configured. The Maven build and controls are planned. Complete Phase 0 and stop for review before
-starting Phase 1.
+**Next step** — Review [Phase 0](#phase-0-bootstrap) as `bootstrap-javafx-build`.
+Check the [wrapper build](README.md#verify-a-checkout) and CI results before starting Phase 1.
 
 - [Roadmap](#roadmap)
 - [Working with OpenSpec](#working-with-openspec)
@@ -88,7 +87,7 @@ build command that contributors rely on is observable behavior and belongs in a 
 
 ### First proposal
 
-An OpenSpec-enabled agent can start with this request.
+The first change illustrates how to scope a request for an OpenSpec-enabled agent.
 
 > Use `openspec-propose` to plan `bootstrap-javafx-build` from Phase 0 of PROJECT_PLAN.md.
 > Specify the clean-checkout build and CI behavior under `java-build`. Include the Maven parent,
