@@ -11,8 +11,8 @@ platform's own APIs. The same input should produce the same reading on every sup
 scale and rendering model. The second proves that a specialized instrument can reuse it without
 copying code or pulling in unrelated controls.
 
-**Next step** — Review [Phase 0](#phase-0-bootstrap) as `bootstrap-javafx-build`.
-Check the [wrapper build](README.md#verify-a-checkout) and CI results before starting Phase 1.
+**Phase 0 reviewed.** The [review record](openspec/changes/archive/2026-12-31-bootstrap-javafx-build/tasks.md#phase-0-review-results)
+covers the successful Linux and Windows builds and the remaining Windows environment check.
 
 - [Roadmap](#roadmap)
 - [Working with OpenSpec](#working-with-openspec)
