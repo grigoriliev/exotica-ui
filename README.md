@@ -7,7 +7,8 @@ The goal is to let you add a single gauge to an application, bind it to a live
 reading and style it with the tools your UI framework already provides.
 
 **Phase 1** — The [JavaFX radial gauge](foundations/radial-gauge/README.md)
-is available from a local build. The pressure control and showcase are planned.
+and [interactive showcase](#run-the-javafx-showcase) are available from a local
+build. The pressure control is planned.
 
 ## Verify a checkout
 
@@ -26,6 +27,7 @@ Run these commands from the repository root on Unix.
 ```sh
 ./mvnw --version
 ./mvnw clean verify
+./mvnw -pl :showcase-javafx -am clean verify
 ./mvnw -pl :radial-gauge-javafx -am clean verify
 ```
 
@@ -34,21 +36,61 @@ On Windows, use Command Prompt with Windows PowerShell available.
 ```bat
 mvnw.cmd --version
 mvnw.cmd clean verify
+mvnw.cmd -pl :showcase-javafx -am clean verify
 mvnw.cmd -pl :radial-gauge-javafx -am clean verify
 ```
 
 Check that the version output shows Java 25 and Maven 3.9.16.
 The [parent POM](pom.xml) manages JavaFX Controls 27.0.1.1 and JUnit Jupiter
-6.1.3. The first build verifies the whole reactor. The last targets the
-radial gauge and its prerequisites. Both compile the library, run scale
-and live toolkit tests and package a modular JAR with default CSS.
+6.1.3. The root build verifies the whole reactor. Targeting the showcase
+also builds the parent and radial library. Targeting the radial gauge builds
+only the parent and library. Each included module runs logic and toolkit tests
+and produces a modular JAR. The radial JAR includes the default CSS.
+Verification closes its test windows automatically.
 [Independent consumption](foundations/radial-gauge/README.md) requires
 a separate install and an application outside the checkout.
 
 The [Java build workflow](.github/workflows/java-build.yml) runs on pushes
 and pull requests. Linux and Windows jobs select JDK 25, cache Maven
 dependencies, print the wrapper's version information and run the root build.
-Both jobs check Surefire reports for execution of both suites. Check the failed step's log if a job fails.
+Both jobs check the Surefire reports for successful logic and toolkit runs
+in each module. Check the failed step's log for the affected suite.
+
+## Run the JavaFX showcase
+
+Use the [checkout prerequisites](#verify-a-checkout) with an interactive
+graphical session. From the repository root, install the parent and radial
+library locally, then launch the application. Repeat the install after changing
+the parent or library. The launch command builds only the showcase and loads
+its dependencies from the Maven repository.
+
+On Unix run
+
+```sh
+./mvnw -pl :radial-gauge-javafx -am clean install
+./mvnw -pl :showcase-javafx javafx:run
+```
+
+In Windows Command Prompt run
+
+```bat
+mvnw.cmd -pl :radial-gauge-javafx -am clean install
+mvnw.cmd -pl :showcase-javafx javafx:run
+```
+
+Move **Reading** with the arrow keys or drag the slider. Enter both bounds
+as signed or unsigned decimals using a dot and an optional exponent. **Apply**
+commits both together. The slider keeps the current reading when possible and
+moves to the nearest endpoint otherwise.
+
+Try **10** and **5**. After Apply, the error leaves the original scale active.
+Move the slider to **25**, change the maximum to **4e1** and apply again.
+The dial now reads 25 on a 10–40 scale. Toggle **Animate needle**, switch
+**Theme** and resize the window to compare the same dial. Close it to exit.
+
+Select and copy the Java examples in the side panel. See the
+[radial guide](foundations/radial-gauge/README.md) for the Maven dependency,
+module declaration, styling and sizing limits.
 
 ## First milestone
 
@@ -59,7 +101,7 @@ and a small application that demonstrates them together.
 | --- | --- |
 | [RadialGauge](foundations/radial-gauge/README.md) | Map a reading to a needle position and customize the scale, labels and warning zones. |
 | [PressureGauge](PROJECT_PLAN.md#phase-2-pressure-gauge) | Use the same scale with an industrial dial and a default range of 0–10 bar. |
-| [JavaFX showcase](PROJECT_PLAN.md#milestone-acceptance) | Adjust live readings, resize the controls and try different themes and animation settings. |
+| [JavaFX showcase](#run-the-javafx-showcase) | Adjust the radial range and reading, resize the dial and compare themes and motion. |
 
 The [roadmap](PROJECT_PLAN.md#later-phases) also covers an analog VU meter,
 Web Components and Compose Multiplatform. Each platform will use native rendering

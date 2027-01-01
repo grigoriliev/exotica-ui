@@ -36,5 +36,5 @@ jobs:
         run: |
           call mvnw.cmd --version || exit /b 1
           call mvnw.cmd clean verify || exit /b 1
-      - name: Check radial logic and toolkit execution
-        run: python .github/check-radial-tests.py
+      - name: Check radial and showcase logic and toolkit execution
+        run: python .github/check-java-tests.py

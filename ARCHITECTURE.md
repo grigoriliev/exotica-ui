@@ -3,30 +3,37 @@
 ## What exists today
 
 The [root POM](pom.xml) is the Java parent and aggregation point. It builds the
-[radial gauge](foundations/radial-gauge/javafx/pom.xml). It sets release 25, UTF-8, lifecycle plugin versions and
-Surefire module-path defaults. Dependency management supplies JavaFX Controls
+[radial gauge](foundations/radial-gauge/javafx/pom.xml) and the
+[JavaFX showcase](showcase/javafx/pom.xml). It sets release 25, UTF-8,
+lifecycle and JavaFX launch plugin versions and Surefire module-path defaults.
+Dependency management supplies JavaFX Controls
 and JUnit versions when a child declares those dependencies.
 
 The [wrapper configuration](.mvn/wrapper/maven-wrapper.properties) pins Maven
 and its checksum for both launchers. The [CI workflow](.github/workflows/java-build.yml)
 runs the root build from the [checkout instructions](README.md#verify-a-checkout).
 The Linux job uses GTK and Xvfb and Windows uses the hosted desktop.
-Both check for executed logic and toolkit suites. Independent consumer checks
-use the installed modular JAR and its stylesheet outside the source tree.
+Both check for executed logic and toolkit suites in each module.
+Independent consumer checks use the installed modular JAR and its stylesheet
+outside the source tree.
 
 See [AGENTS.md](AGENTS.md) for repository checks and the
 [OpenSpec workflow](PROJECT_PLAN.md#working-with-openspec) for the path from
 a proposed change to an accepted contract.
 
-## Planned first milestone
+## JavaFX dependencies
 
-The [roadmap](PROJECT_PLAN.md#roadmap) introduces these paths with their first
-implementations. Each arrow means “depends on”.
+Each arrow means “depends on”. The application uses the exported gauge API
+and JavaFX Controls. Only its entry package is exported to JavaFX Graphics.
 
 ```text
-showcase/javafx/  →  components/pressure-gauge/javafx/
-       ↓                         ↓
-       └──────────→  foundations/radial-gauge/javafx/
+showcase/javafx/  →  foundations/radial-gauge/javafx/
+```
+
+The [roadmap](PROJECT_PLAN.md#roadmap) adds a second path in Phase 2.
+
+```text
+showcase/javafx/  →  components/pressure-gauge/javafx/  →  foundations/radial-gauge/javafx/
 ```
 
 The radial gauge is usable directly. It owns the reusable scale and
