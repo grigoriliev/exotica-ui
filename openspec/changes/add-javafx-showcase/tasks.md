@@ -23,7 +23,7 @@
 - [x] 4.1 Extend the GitHub Actions report check and workflow step to cover both modules. Update the README verification commands and CI description. Test the checker against passing reports and copies with each showcase suite missing or entirely skipped. Confirm failures identify the suite.
 - [ ] 4.2 With JDK 25 and a display, check `./mvnw --version` for Java 25 and Maven 3.9.16. Before installing project artifacts in a fresh repository run `./mvnw clean verify`, `./mvnw -pl :showcase-javafx -am clean verify` and `./mvnw -pl :radial-gauge-javafx -am clean verify`. Check reactor membership, packaged JARs, executed suites and unattended exit. Repeat with `mvnw.cmd` on Windows.
 - [x] 4.3 Install the radial library and run the radial README's modular and classpath examples outside the checkout. Check its JPMS descriptor, packaged CSS and the dependency tree of an isolated Maven consumer for independence from the showcase.
-- [ ] 4.4 Check Linux and Windows job logs for successful root builds and all four suite reports. Record outcomes and outstanding platform checks here. Run `openspec validate add-javafx-showcase --strict` and compare the scenario evidence with both deltas.
+- [x] 4.4 Check Linux and Windows job logs for successful root builds and all four suite reports. Record outcomes and outstanding platform checks here. Run `openspec validate add-javafx-showcase --strict` and compare the scenario evidence with both deltas.
 
 ## Verification notes
 
@@ -72,8 +72,21 @@
   with all four reports accepted. The radial-only build passed 23 tests.
   No tests were skipped.
 
+### GitHub Actions
+
+[Run 53074220273](https://github.com/grigoriliev/exotica-ui/actions/runs/53074220273)
+for commit `3778101` passed the root build on Linux (`ubuntu-latest`) and
+Windows (`windows-latest`). The report checker confirmed 53 tests passed on
+each platform across all four suites.
+
+| Suite | Linux | Windows |
+| --- | ---: | ---: |
+| RadialScaleTest | 7 | 7 |
+| RadialToolkitTest | 16 | 16 |
+| RangeDraftTest | 19 | 19 |
+| ShowcaseToolkitTest | 11 | 11 |
+
 ### Outstanding platform checks
 
 Tasks 1.3 and 4.2 still need the Windows Command Prompt launch, close and
-verification sequences on a Windows desktop. Task 4.4 still needs the Linux
-and Windows GitHub Actions logs for this change after a push or pull request.
+verification sequences on a Windows desktop.
